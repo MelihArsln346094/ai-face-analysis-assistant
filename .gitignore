@@ -1,0 +1,36 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# Python bytecode
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Project Generated Files & Models
+# MediaPipe model is downloaded automatically if missing
+face_landmarker.task
+
+# Locally collected dataset and trained ML model
+# (Users will generate their own by running step4 and step5)
+face_dataset.csv
+my_emotion_model.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
